@@ -18,32 +18,101 @@
       href="https://cdn.jsdelivr.net/npm/remixicon@4.5.0/fonts/remixicon.css"
       rel="stylesheet"
     />
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
   </head>
   <body>
     <!-- App shell: wraps the entire single-page experience -->
     <div class="app-shell">
-      <!-- Header: displays greeting, time, date, and theme toggle -->
-      <header class="topbar" aria-label="Top bar">
+      <!-- Sidebar navigation and workspace controls -->
+      <aside class="topbar" aria-label="Sidebar navigation">
         <div class="brand-block">
           <div class="brand-mark" aria-hidden="true">
             <i class="ri-flashlight-fill"></i>
           </div>
-          <div>
-            <p class="eyebrow">Productivity Workspace</p>
-            <h1>Flowboard</h1>
+          <div class="brand-copy">
+            <p class="eyebrow">Productivity</p>
+            <h1>Productivity Dashboard</h1>
           </div>
         </div>
 
-        <div class="topbar-actions">
-          <div class="status-pill">
-            <i class="ri-time-line"></i>
-            <span>Current Time</span>
-          </div>
-          <button type="button" class="theme-toggle" aria-label="Toggle theme">
-            <i class="ri-moon-line"></i>
-          </button>
-        </div>
-      </header>
+        <nav class="sidebar-nav" aria-label="Productivity features">
+          <a
+            href="#"
+            class="nav-item active"
+            data-feature="overview"
+            data-label="Overview"
+          >
+            <span class="nav-icon"><i class="ri-dashboard-line"></i></span>
+            <span class="nav-label">Overview</span>
+          </a>
+          <a
+            href="#"
+            class="nav-item"
+            data-feature="todo"
+            data-label="Todo List"
+          >
+            <span class="nav-icon"
+              ><i class="ri-checkbox-circle-line"></i
+            ></span>
+            <span class="nav-label">Todo List</span>
+          </a>
+          <a
+            href="#"
+            class="nav-item"
+            data-feature="planner"
+            data-label="Daily Planner"
+          >
+            <span class="nav-icon"><i class="ri-calendar-event-line"></i></span>
+            <span class="nav-label">Daily Planner</span>
+          </a>
+          <a
+            href="#"
+            class="nav-item"
+            data-feature="quote"
+            data-label="Motivation"
+          >
+            <span class="nav-icon"><i class="ri-quote-text"></i></span>
+            <span class="nav-label">Motivation</span>
+          </a>
+          <a
+            href="#"
+            class="nav-item"
+            data-feature="pomodoro"
+            data-label="Pomodoro"
+          >
+            <span class="nav-icon"><i class="ri-timer-flash-line"></i></span>
+            <span class="nav-label">Pomodoro</span>
+          </a>
+          <a
+            href="#"
+            class="nav-item"
+            data-feature="weather"
+            data-label="Weather"
+          >
+            <span class="nav-icon"><i class="ri-cloud-line"></i></span>
+            <span class="nav-label">Weather</span>
+          </a>
+          <a
+            href="#"
+            class="nav-item"
+            data-feature="datetime"
+            data-label="Date & Time"
+          >
+            <span class="nav-icon"><i class="ri-time-line"></i></span>
+            <span class="nav-label">Date &amp; Time</span>
+          </a>
+          <a
+            href="#"
+            class="nav-item"
+            data-feature="goals"
+            data-label="Daily Goals"
+          >
+            <span class="nav-icon"><i class="ri-bullseye-line"></i></span>
+            <span class="nav-label">Daily Goals</span>
+          </a>
+        </nav>
+      </aside>
 
       <!-- Main dashboard view -->
       <main class="dashboard-view" id="dashboard-view" aria-label="Dashboard">
@@ -56,6 +125,19 @@
             </p>
           </div>
           <div class="hero-panel" aria-label="Summary panel">
+            <div class="hero-toolbar">
+              <div class="status-pill">
+                <i class="ri-time-line"></i>
+                <span>Current Time</span>
+              </div>
+              <button
+                type="button"
+                class="theme-toggle"
+                aria-label="Toggle theme"
+              >
+                <i class="ri-moon-line"></i>
+              </button>
+            </div>
             <p class="hero-label">Now</p>
             <p class="hero-time">08:30</p>
             <p class="hero-date">Monday, July 15</p>
