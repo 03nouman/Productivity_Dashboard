@@ -1,0 +1,295 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Productivity Dashboard</title>
+    <meta
+      name="description"
+      content="A modern productivity dashboard built with semantic HTML5."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/remixicon@4.5.0/fonts/remixicon.css"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <!-- App shell: wraps the entire single-page experience -->
+    <div class="app-shell">
+      <!-- Header: displays greeting, time, date, and theme toggle -->
+      <header class="topbar" aria-label="Top bar">
+        <div class="brand-block">
+          <div class="brand-mark" aria-hidden="true">
+            <i class="ri-flashlight-fill"></i>
+          </div>
+          <div>
+            <p class="eyebrow">Productivity Workspace</p>
+            <h1>Flowboard</h1>
+          </div>
+        </div>
+
+        <div class="topbar-actions">
+          <div class="status-pill">
+            <i class="ri-time-line"></i>
+            <span>Current Time</span>
+          </div>
+          <button type="button" class="theme-toggle" aria-label="Toggle theme">
+            <i class="ri-moon-line"></i>
+          </button>
+        </div>
+      </header>
+
+      <!-- Main dashboard view -->
+      <main class="dashboard-view" id="dashboard-view" aria-label="Dashboard">
+        <section class="hero-card" aria-labelledby="hero-title">
+          <div class="hero-copy">
+            <p class="eyebrow">Today’s Focus</p>
+            <h2 id="hero-title">Create calm momentum for the day ahead.</h2>
+            <p>
+              A premium workspace for planning, reflecting, and staying focused.
+            </p>
+          </div>
+          <div class="hero-panel" aria-label="Summary panel">
+            <p class="hero-label">Now</p>
+            <p class="hero-time">08:30</p>
+            <p class="hero-date">Monday, July 15</p>
+          </div>
+        </section>
+
+        <!-- Dashboard feature grid -->
+        <section class="feature-grid" aria-label="Productivity tools">
+          <article class="feature-card" data-feature="todo">
+            <i class="ri-checkbox-circle-line"></i>
+            <h3>Todo List</h3>
+            <p>Organize your priorities with clarity and ease.</p>
+          </article>
+
+          <article class="feature-card" data-feature="planner">
+            <i class="ri-calendar-event-line"></i>
+            <h3>Daily Planner</h3>
+            <p>Shape your day from morning to evening.</p>
+          </article>
+
+          <article class="feature-card" data-feature="quote">
+            <i class="ri-quote-text"></i>
+            <h3>Motivation Quotes</h3>
+            <p>Stay inspired with fresh, uplifting thoughts.</p>
+          </article>
+
+          <article class="feature-card" data-feature="pomodoro">
+            <i class="ri-timer-flash-line"></i>
+            <h3>Pomodoro Timer</h3>
+            <p>Work in focused, restorative intervals.</p>
+          </article>
+
+          <article class="feature-card" data-feature="weather">
+            <i class="ri-cloud-line"></i>
+            <h3>Weather</h3>
+            <p>Check the atmosphere before you begin.</p>
+          </article>
+
+          <article class="feature-card" data-feature="datetime">
+            <i class="ri-time-line"></i>
+            <h3>Date &amp; Time</h3>
+            <p>Keep track of your live clock at a glance.</p>
+          </article>
+
+          <article class="feature-card" data-feature="goals">
+            <i class="ri-bullseye-line"></i>
+            <h3>Daily Goals</h3>
+            <p>Track your progress with simple milestones.</p>
+          </article>
+        </section>
+      </main>
+
+      <!-- Feature container: only one feature view is shown at a time -->
+      <section class="feature-container" aria-label="Feature screens">
+        <!-- Todo feature -->
+        <section
+          id="todo-screen"
+          class="feature-screen"
+          aria-labelledby="todo-title"
+        >
+          <button type="button" class="back-button">
+            <i class="ri-arrow-left-line"></i>
+            <span>Back</span>
+          </button>
+
+          <div class="feature-heading">
+            <p class="eyebrow">Todo List</p>
+            <h2 id="todo-title">Stay on top of your priorities</h2>
+            <p class="feature-subtitle">
+              Capture tasks, mark progress, and keep focus.
+            </p>
+          </div>
+
+          <div class="feature-content">
+            <h3>Today’s tasks</h3>
+            <p>Task cards and controls will appear here.</p>
+          </div>
+        </section>
+
+        <!-- Planner feature -->
+        <section
+          id="planner-screen"
+          class="feature-screen"
+          aria-labelledby="planner-title"
+        >
+          <button type="button" class="back-button">
+            <i class="ri-arrow-left-line"></i>
+            <span>Back</span>
+          </button>
+
+          <div class="feature-heading">
+            <p class="eyebrow">Daily Planner</p>
+            <h2 id="planner-title">Shape your day with intention</h2>
+            <p class="feature-subtitle">
+              A flexible timeline for your most important blocks.
+            </p>
+          </div>
+
+          <div class="feature-content">
+            <h3>Planning timeline</h3>
+            <p>Hourly blocks and planner notes will appear here.</p>
+          </div>
+        </section>
+
+        <!-- Quote feature -->
+        <section
+          id="quote-screen"
+          class="feature-screen"
+          aria-labelledby="quote-title"
+        >
+          <button type="button" class="back-button">
+            <i class="ri-arrow-left-line"></i>
+            <span>Back</span>
+          </button>
+
+          <div class="feature-heading">
+            <p class="eyebrow">Motivation</p>
+            <h2 id="quote-title">Find a fresh spark</h2>
+            <p class="feature-subtitle">
+              A thoughtful quote experience for your mindset.
+            </p>
+          </div>
+
+          <div class="feature-content">
+            <h3>Inspiration</h3>
+            <p>Quote content and a new quote action will appear here.</p>
+          </div>
+        </section>
+
+        <!-- Pomodoro feature -->
+        <section
+          id="pomodoro-screen"
+          class="feature-screen"
+          aria-labelledby="pomodoro-title"
+        >
+          <button type="button" class="back-button">
+            <i class="ri-arrow-left-line"></i>
+            <span>Back</span>
+          </button>
+
+          <div class="feature-heading">
+            <p class="eyebrow">Pomodoro</p>
+            <h2 id="pomodoro-title">Focus with a simple timer</h2>
+            <p class="feature-subtitle">
+              A clean countdown experience for deep work.
+            </p>
+          </div>
+
+          <div class="feature-content">
+            <h3>Timer controls</h3>
+            <p>Start, pause, reset, and work mode options will appear here.</p>
+          </div>
+        </section>
+
+        <!-- Weather feature -->
+        <section
+          id="weather-screen"
+          class="feature-screen"
+          aria-labelledby="weather-title"
+        >
+          <button type="button" class="back-button">
+            <i class="ri-arrow-left-line"></i>
+            <span>Back</span>
+          </button>
+
+          <div class="feature-heading">
+            <p class="eyebrow">Weather</p>
+            <h2 id="weather-title">A calm weather experience</h2>
+            <p class="feature-subtitle">
+              Stay connected to the conditions around you.
+            </p>
+          </div>
+
+          <div class="feature-content">
+            <h3>Forecast details</h3>
+            <p>Weather data cards and visual details will appear here.</p>
+          </div>
+        </section>
+
+        <!-- Date and time feature -->
+        <section
+          id="datetime-screen"
+          class="feature-screen"
+          aria-labelledby="datetime-title"
+        >
+          <button type="button" class="back-button">
+            <i class="ri-arrow-left-line"></i>
+            <span>Back</span>
+          </button>
+
+          <div class="feature-heading">
+            <p class="eyebrow">Date &amp; Time</p>
+            <h2 id="datetime-title">Live clock and calendar</h2>
+            <p class="feature-subtitle">A polished digital clock experience.</p>
+          </div>
+
+          <div class="feature-content">
+            <h3>Current time</h3>
+            <p>Live date, time, and day information will appear here.</p>
+          </div>
+        </section>
+
+        <!-- Goals feature -->
+        <section
+          id="goals-screen"
+          class="feature-screen"
+          aria-labelledby="goals-title"
+        >
+          <button type="button" class="back-button">
+            <i class="ri-arrow-left-line"></i>
+            <span>Back</span>
+          </button>
+
+          <div class="feature-heading">
+            <p class="eyebrow">Daily Goals</p>
+            <h2 id="goals-title">Measure progress with clarity</h2>
+            <p class="feature-subtitle">
+              Track completed goals and progress at a glance.
+            </p>
+          </div>
+
+          <div class="feature-content">
+            <h3>Goal tracking</h3>
+            <p>
+              Goal inputs, progress bars, and status cards will appear here.
+            </p>
+          </div>
+        </section>
+      </section>
+
+      <!-- Footer: optional polished footer area -->
+      <footer class="page-footer">
+        <p>Built for calm, focused work.</p>
+      </footer>
+    </div>
+  </body>
+</html>
